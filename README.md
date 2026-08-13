@@ -4,7 +4,9 @@
 
 This project presents an interactive sales analytics dashboard developed using Microsoft Power BI. The dashboard transforms raw business data into clear, actionable insights to support data-driven decision-making.
 
-The analysis focuses on sales performance, geographic trends, customer and product performance, and key business KPIs.
+## 📊 Dashboard Preview
+
+![Power BI Sales Dashboard](dashboard_overview.png)
 
 ## 🎯 Business Objectives
 
